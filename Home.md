@@ -1,1 +1,1 @@
-Welcome to the documenti wiki!
+Welcome to the wiki!
