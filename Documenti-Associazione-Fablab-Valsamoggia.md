@@ -1,0 +1,1 @@
+![tesseramento](C:\Users\JD3\Works\FabLabValsamoggia\Documenti_costituzione APS\tesseramento_2015)
